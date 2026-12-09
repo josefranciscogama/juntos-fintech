@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juntos | Início</title>
+    <link rel="icon" href="./image/logo-juntos.svg">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="bg-white font-juntos text-gray-900">
+    <div class="flex min-h-screen flex-col lg:flex-row">
+
+        <aside class="bg-marinho text-white lg:sticky lg:top-0 lg:h-screen lg:w-60 lg:shrink-0">
+            <div class="flex items-center justify-between px-5 py-4 lg:block lg:px-4 lg:pt-12">
+                <a href="index.html" class="flex items-center gap-2 text-3xl font-bold lg:text-4xl">
+                    <img src="./image/logo-juntos.svg" alt="Logo Juntos" class="h-9 w-10 lg:h-10 lg:w-11">Juntos
+                </a>
+                <p class="hidden text-sm font-light sm:block lg:mt-3 lg:text-lg">Mais que finanças,<br>Um futuro juntos.</p>
+            </div>
+
+            <nav class="px-3 pb-3 lg:mt-8 lg:pb-0">
+                <ul class="grid grid-cols-3 gap-1 sm:flex sm:flex-wrap lg:flex-col lg:gap-4">
+                    <li><a href="index.html" class="menu-link bg-marinho-claro"><img src="./image/inicio.svg" alt="" class="h-5 w-5">Início</a></li>
+                    <li><a href="#" class="menu-link"><img src="./image/despesas.svg" alt="" class="h-5 w-5">Despesas</a></li>
+                    <li><a href="#" class="menu-link"><img src="./image/receitas.svg" alt="" class="h-5 w-5">Receitas</a></li>
+                    <li><a href="#" class="menu-link"><img src="./image/movimentacoes.svg" alt="" class="h-5 w-5">Movimentações</a></li>
+                    <li><a href="#" class="menu-link"><img src="./image/metas.svg" alt="" class="h-5 w-5">Metas</a></li>
+                    <li><a href="#" class="menu-link"><img src="./image/configuracoes.svg" alt="" class="h-5 w-5">Configurações</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="flex min-w-0 flex-1 flex-col">
+
+            <header class="flex flex-col-reverse gap-4 border-b border-gray-200 px-4 py-4 sm:flex-row sm:items-center sm:px-8">
+                <form action="#" class="flex min-w-0 flex-1 items-center gap-3 rounded-full border border-gray-300 px-5 py-3 focus-within:border-agua-escuro">
+                    <label for="busca"><img src="./image/busca.svg" alt="Buscar" class="h-6 w-6"></label>
+                    <input type="search" id="busca" placeholder="Buscar por descrição, categoria ou valor ..." class="w-full min-w-0 bg-transparent outline-none placeholder:text-gray-500">
+                </form>
+
+                <div class="flex items-center justify-between gap-4 sm:justify-end">
+                    <a href="#" class="relative rounded-lg p-2 hover:bg-gray-100">
+                        <img src="./image/sino.svg" alt="Notificações" class="h-8 w-8">
+                        <span class="absolute right-2 top-2 h-3 w-3 rounded-full bg-despesa"></span>
+                    </a>
+
+                    <a href="#" class="flex items-center gap-3">
+                        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-gray-300 text-sm font-bold text-marinho">J&amp;P</span>
+                        <span class="flex flex-col leading-tight">
+                            <strong>José &amp; Paula</strong>
+                            <small class="text-xs font-semibold text-cinza">Conta conjunta</small>
+                        </span>
+                        <img src="./image/seta-baixo.svg" alt="" class="h-5 w-5">
+                    </a>
+                </div>
+            </header>
+
+            <main class="flex-1 space-y-6 px-4 py-6 sm:px-8">
+
+                <section class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                    <div>
+                        <h1 class="text-2xl font-bold sm:text-3xl">Olá, José e Paula!</h1>
+                        <p class="mt-1 font-semibold text-cinza">Veja como estão as finanças de vocês hoje</p>
+                    </div>
+
+                    <a href="#" class="flex w-fit items-center gap-3 rounded-full border-4 border-gray-200 px-5 py-2 text-lg font-bold hover:border-agua">
+                        <img src="./image/calendario.svg" alt="" class="h-6 w-6">
+                        <time datetime="2026-12">DEZ 2026</time>
+                        <img src="./image/seta-baixo.svg" alt="" class="h-5 w-5">
+                    </a>
+                </section>
+
+                <section class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+
+                    <article class="card bg-receita-fundo">
+                        <div>
+                            <h2 class="text-sm font-semibold text-gray-700">Saldo conjunto</h2>
+                            <p class="mt-2 text-2xl font-bold text-gray-800">R$ 6.500,00</p>
+                        </div>
+                        <span class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-receita">
+                            <img src="./image/saldo.svg" alt="" class="h-8 w-8">
+                        </span>
+                    </article>
+
+                    <article class="card bg-receita-fundo">
+                        <div>
+                            <h2 class="text-sm font-semibold text-gray-700">Receitas do mês</h2>
+                            <p class="mt-2 text-2xl font-bold text-gray-800">R$ 10.000,00</p>
+                        </div>
+                        <span class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-receita">
+                            <img src="./image/seta-cima-receita.svg" alt="" class="h-8 w-8">
+                        </span>
+                    </article>
+
+                    <article class="card bg-despesa-fundo sm:col-span-2 xl:col-span-1">
+                        <div>
+                            <h2 class="text-sm font-semibold text-gray-700">Despesas do mês</h2>
+                            <p class="mt-2 text-2xl font-bold text-gray-800">R$ 5.000,00</p>
+                        </div>
+                        <span class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-despesa">
+                            <img src="./image/seta-baixo-despesa.svg" alt="" class="h-8 w-8">
+                        </span>
+                    </article>
+
+                </section>
+
+                <div class="grid grid-cols-1 gap-6 xl:grid-cols-3">
+
+                    <section class="painel xl:col-span-2">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <h2 class="text-xl font-bold text-gray-700">Resumo financeiro</h2>
+                            <div class="flex rounded-lg bg-white text-sm">
+                                <a href="#" class="px-3 py-1.5 text-gray-400 hover:text-gray-700">7 dias</a>
+                                <a href="#" class="px-3 py-1.5 text-gray-400 hover:text-gray-700">15 dias</a>
+                                <a href="#" class="rounded-lg bg-gray-400 px-3 py-1.5 text-white">30 dias</a>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <caption class="mb-3 text-left text-xs font-semibold text-cinza">Receitas e despesas por semana</caption>
+                                <thead class="border-b border-gray-300 text-cinza">
+                                    <tr>
+                                        <th class="w-24 py-2 font-semibold">Semana</th>
+                                        <th class="py-2 font-semibold">Receitas</th>
+                                        <th class="py-2 font-semibold">Despesas</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="py-3 font-semibold">Semana 1</td>
+                                        <td class="py-3 pr-4">
+                                            <div class="mb-1 h-3 w-[50%] rounded-full bg-receita"></div>
+                                            <span class="text-xs">R$ 2.500,00</span>
+                                        </td>
+                                        <td class="py-3">
+                                            <div class="mb-1 h-3 w-[32%] rounded-full bg-despesa"></div>
+                                            <span class="text-xs">R$ 1.600,00</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3 font-semibold">Semana 2</td>
+                                        <td class="py-3 pr-4">
+                                            <div class="mb-1 h-3 w-[18%] rounded-full bg-receita"></div>
+                                            <span class="text-xs">R$ 900,00</span>
+                                        </td>
+                                        <td class="py-3">
+                                            <div class="mb-1 h-3 w-[25%] rounded-full bg-despesa"></div>
+                                            <span class="text-xs">R$ 1.250,00</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3 font-semibold">Semana 3</td>
+                                        <td class="py-3 pr-4">
+                                            <div class="mb-1 h-3 w-full rounded-full bg-receita"></div>
+                                            <span class="text-xs">R$ 5.000,00</span>
+                                        </td>
+                                        <td class="py-3">
+                                            <div class="mb-1 h-3 w-[27%] rounded-full bg-despesa"></div>
+                                            <span class="text-xs">R$ 1.350,00</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3 font-semibold">Semana 4</td>
+                                        <td class="py-3 pr-4">
+                                            <div class="mb-1 h-3 w-[32%] rounded-full bg-receita"></div>
+                                            <span class="text-xs">R$ 1.600,00</span>
+                                        </td>
+                                        <td class="py-3">
+                                            <div class="mb-1 h-3 w-[16%] rounded-full bg-despesa"></div>
+                                            <span class="text-xs">R$ 800,00</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section class="painel">
+                        <h2 class="text-center text-xl font-bold text-gray-700">Próximas Contas</h2>
+
+                        <table class="mt-3 w-full text-left text-sm">
+                            <caption class="mb-3 text-xs font-semibold text-cinza">Contas a vencer em dezembro</caption>
+                            <thead class="border-b border-gray-300 text-cinza">
+                                <tr>
+                                    <th class="py-2 font-semibold">Conta</th>
+                                    <th class="py-2 font-semibold">Vencimento</th>
+                                    <th class="py-2 text-right font-semibold">Valor</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-300">
+                                <tr>
+                                    <td class="py-3 font-semibold">Aluguel</td>
+                                    <td class="py-3 text-cinza">10/12</td>
+                                    <td class="py-3 text-right font-bold">R$ 1.800,00</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-semibold">Conta de luz</td>
+                                    <td class="py-3 text-cinza">12/12</td>
+                                    <td class="py-3 text-right font-bold">R$ 210,00</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-semibold">Internet</td>
+                                    <td class="py-3 text-cinza">15/12</td>
+                                    <td class="py-3 text-right font-bold">R$ 120,00</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-semibold">Cartão de crédito</td>
+                                    <td class="py-3 text-cinza">20/12</td>
+                                    <td class="py-3 text-right font-bold">R$ 950,00</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-semibold">Academia</td>
+                                    <td class="py-3 text-cinza">22/12</td>
+                                    <td class="py-3 text-right font-bold">R$ 180,00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </section>
+
+                </div>
+
+                <section class="painel">
+                    <h2 class="text-xl font-bold text-gray-700">Últimas movimentações</h2>
+
+                    <div class="mt-3">
+                        <table class="w-full text-left text-xs sm:text-sm">
+                            <thead class="border-b border-gray-300 text-cinza">
+                                <tr>
+                                    <th class="py-2 pr-2 font-semibold sm:pr-4">Data</th>
+                                    <th class="py-2 pr-4 font-semibold">Descrição</th>
+                                    <th class="hidden py-2 pr-4 font-semibold sm:table-cell">Categoria</th>
+                                    <th class="py-2 pr-4 text-right font-semibold">Valor</th>
+                                    <th class="hidden py-2 text-center font-semibold sm:table-cell">Tipo</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr class="hover:bg-white">
+                                    <td class="py-3 pr-2 sm:pr-4">05/12/2026</td>
+                                    <td class="py-3 pr-4 font-semibold">Salário José</td>
+                                    <td class="hidden py-3 pr-4 sm:table-cell">Salário</td>
+                                    <td class="whitespace-nowrap py-3 text-right font-bold sm:pr-4 text-agua-escuro">+ R$ 5.000,00</td>
+                                    <td class="hidden py-3 text-center sm:table-cell"><span class="rounded-full bg-receita-fundo px-3 py-1 text-xs font-bold text-agua-escuro">Receita</span></td>
+                                </tr>
+                                <tr class="hover:bg-white">
+                                    <td class="py-3 pr-2 sm:pr-4">04/12/2026</td>
+                                    <td class="py-3 pr-4 font-semibold">Supermercado</td>
+                                    <td class="hidden py-3 pr-4 sm:table-cell">Alimentação</td>
+                                    <td class="whitespace-nowrap py-3 text-right font-bold sm:pr-4 text-despesa">- R$ 640,00</td>
+                                    <td class="hidden py-3 text-center sm:table-cell"><span class="rounded-full bg-despesa-fundo px-3 py-1 text-xs font-bold text-despesa">Despesa</span></td>
+                                </tr>
+                                <tr class="hover:bg-white">
+                                    <td class="py-3 pr-2 sm:pr-4">03/12/2026</td>
+                                    <td class="py-3 pr-4 font-semibold">Salário Paula</td>
+                                    <td class="hidden py-3 pr-4 sm:table-cell">Salário</td>
+                                    <td class="whitespace-nowrap py-3 text-right font-bold sm:pr-4 text-agua-escuro">+ R$ 5.000,00</td>
+                                    <td class="hidden py-3 text-center sm:table-cell"><span class="rounded-full bg-receita-fundo px-3 py-1 text-xs font-bold text-agua-escuro">Receita</span></td>
+                                </tr>
+                                <tr class="hover:bg-white">
+                                    <td class="py-3 pr-2 sm:pr-4">02/12/2026</td>
+                                    <td class="py-3 pr-4 font-semibold">Combustível</td>
+                                    <td class="hidden py-3 pr-4 sm:table-cell">Transporte</td>
+                                    <td class="whitespace-nowrap py-3 text-right font-bold sm:pr-4 text-despesa">- R$ 280,00</td>
+                                    <td class="hidden py-3 text-center sm:table-cell"><span class="rounded-full bg-despesa-fundo px-3 py-1 text-xs font-bold text-despesa">Despesa</span></td>
+                                </tr>
+                                <tr class="hover:bg-white">
+                                    <td class="py-3 pr-2 sm:pr-4">01/12/2026</td>
+                                    <td class="py-3 pr-4 font-semibold">Jantar de aniversário</td>
+                                    <td class="hidden py-3 pr-4 sm:table-cell">Lazer</td>
+                                    <td class="whitespace-nowrap py-3 text-right font-bold sm:pr-4 text-despesa">- R$ 320,00</td>
+                                    <td class="hidden py-3 text-center sm:table-cell"><span class="rounded-full bg-despesa-fundo px-3 py-1 text-xs font-bold text-despesa">Despesa</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

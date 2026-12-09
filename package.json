@@ -1,0 +1,17 @@
+{
+  "name": "juntos-fintech",
+  "version": "1.0.0",
+  "description": "Juntos - Mais que finanças, um futuro juntos. Dashboard do projeto Fintech (FIAP 1TDS Fase 04).",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/css/styles.css --watch"
+  },
+  "keywords": [],
+  "author": "José Francisco",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
